@@ -1,0 +1,5 @@
+com/academy/lab/backend/CatalogBackendApplication.class
+com/academy/lab/backend/CatalogController.class
+com/academy/lab/backend/ApiExceptionHandler.class
+com/academy/lab/backend/CatalogService.class
+com/academy/lab/backend/AcademyDevApi.class
