@@ -1,6 +1,24 @@
+# Environment files
 lab.env
-**/target/
-ui/node_modules/
-ui/dist/
+.env
+.env.*
+
+# Java / Spring Boot build folders (any nested project)
+/**/target/
+
+# Node.js dependencies (any nested project)
+**/node_modules/
+
+# Frontend build output
+**/dist/
+**/build/
+
+# IDE files
+.idea/
+.vscode/
+
+# macOS
 .DS_Store
 
+# Logs
+*.log
